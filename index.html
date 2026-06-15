@@ -1,1 +1,84 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desenvolvimento de Sistemas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">Dev<span>Sistemas</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#sobre">O que é?</a></li>
+                    <li><a href="#etapas">Etapas</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Criando o Futuro Através do Código</h1>
+            <p>Transformamos ideias em soluções digitais robustas, eficientes e escaláveis.</p>
+            <a href="#etapas" class="btn">Conhecer Etapas</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>O que é Desenvolvimento de Sistemas?</h2>
+            <p>É o processo de conceber, especificar, projetar, programar, testar e manter aplicações ou softwares. Engenheiros e desenvolvedores utilizam linguagens de programação para resolver problemas reais e automatizar tarefas do dia a dia.</p>
+        </div>
+    </section>
+
+    <section id="etapas" class="etapas">
+        <div class="container">
+            <h2>Ciclo de Vida do Desenvolvimento</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>1. Requisitos</h3>
+                    <p>Entender a dor do cliente e planejar o que o sistema precisa fazer.</p>
+                </div>
+                <div class="card">
+                    <h3>2. Design/UI</h3>
+                    <p>Criar a interface visual e planejar a experiência do usuário (UX).</p>
+                </div>
+                <div class="card">
+                    <h3>3. Codificação</h3>
+                    <p>Escrever o código usando as melhores tecnologias do mercado.</p>
+                </div>
+                <div class="card">
+                    <h3>4. Testes</h3>
+                    <p>Garantir que o sistema funcione perfeitamente e sem bugs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Fale Conosco</h2>
+            <form id="form-contato">
+                <input type="text" id="nome" placeholder="Seu Nome" required>
+                <input type="email" id="email" placeholder="Seu E-mail" required>
+                <textarea id="mensagem" placeholder="Sua Mensagem" rows="5" required></textarea>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+            <div id="feedback" class="hidden"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 DevSistemas. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
